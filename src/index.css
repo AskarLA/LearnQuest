@@ -1,0 +1,32 @@
+/* Tailwind base layers */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design tokens */
+:root {
+	--bg: #0f1020;
+	--card: #17182e;
+	--text: #e8e8ff;
+	--muted: #b7b7d7;
+}
+
+html, body, #root {
+	height: 100%;
+}
+
+body {
+	margin: 0;
+	background: radial-gradient(1200px 600px at 10% -10%, rgba(124,58,237,0.25), transparent),
+		radial-gradient(1000px 500px at 110% 10%, rgba(56,189,248,0.18), transparent),
+		var(--bg);
+	color: var(--text);
+}
+
+/* Reusable utility classes */
+.btn {
+	@apply inline-flex items-center justify-center rounded-lg bg-primary-600 text-white px-4 py-2 font-semibold shadow-glow hover:bg-primary-500 active:scale-95 transition; 
+}
+.card {
+	@apply rounded-2xl bg-white/5 backdrop-blur border border-white/10 shadow-xl; 
+}
